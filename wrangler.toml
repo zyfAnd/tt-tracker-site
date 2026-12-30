@@ -1,0 +1,6 @@
+name = "tt-tracker"
+compatibility_date = "2026-01-01"
+
+# Static site: serve the contents of site/ as Worker static assets.
+[assets]
+directory = "./site"

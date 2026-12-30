@@ -34,9 +34,9 @@ jobs:
             exit 1
           fi
 
-      - name: Publish site/ to Cloudflare Pages (tt-tracker)
+      - name: Deploy site/ to Cloudflare Worker (tt-tracker)
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy site --project-name=tt-tracker --branch=main
+          command: deploy
