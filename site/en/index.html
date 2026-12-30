@@ -19,7 +19,7 @@
 <main>
 <section>
   <h2>One app, two views of your training</h2>
-  <p>The watch measures while you play; the phone shows how you moved afterwards. No account, no server: your data stays on your own devices.</p>
+  <p>The watch measures while you play; the phone shows how you moved afterwards. The App itself has no account and no server: your data stays on your own devices. The website guestbook stores messages on a server; see the Privacy Policy.</p>
   <div class="grid">
     <div class="card"><h3>Watch: your last stroke at a glance</h3><p>Tap Start Training and play. Strokes are counted automatically, the last stroke is rated light, medium or heavy, and speed, duration, power, calories and heart rate are shown.</p></div>
     <div class="card"><h3>Phone: live while you play</h3><p>With the app open on your phone, every stroke appears as it happens. After training you see session averages and your history. If the phone isn't nearby, the watch sends the session later.</p></div>
@@ -55,6 +55,18 @@
     <li>Video analysis runs entirely on your iPhone. Videos are never uploaded.</li>
   </ul>
 </section>
+<section id="guestbook" data-lang="en">
+  <h2>Guestbook</h2>
+  <p>Share your thoughts, training tips, or feature ideas. Messages are public.</p>
+  <form id="gb-form" class="gb-form">
+    <input name="name" maxlength="20" required placeholder="Name (up to 20 characters)" aria-label="Name">
+    <textarea name="message" maxlength="300" required rows="3" placeholder="Message (up to 300 characters)" aria-label="Message"></textarea>
+    <input name="website" tabindex="-1" autocomplete="off" class="gb-hp" aria-hidden="true">
+    <div class="gb-actions"><button type="submit" class="btn">Post message</button><span id="gb-status" role="status"></span></div>
+  </form>
+  <div id="gb-list" class="gb-list"></div>
+</section>
+<script src="/guestbook.js" defer></script>
 </main>
 <footer><div class="wrap"><span>By Yanfu · 2026</span><span><a href="/en/privacy/">Privacy Policy</a> · <a href="https://github.com/zyfAnd/tt-tracker-site/issues">Feedback</a></span></div></footer>
 </body>

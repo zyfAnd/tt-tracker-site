@@ -40,4 +40,19 @@ footer a { color: var(--link); }
 .privacy h2 { margin-top: 36px; }
 .privacy h2:first-of-type { margin-top: 0; }
 .updated { font-size: 15px; color: var(--muted); }
+.gb-form { display: grid; gap: 10px; max-width: 620px; margin-top: 20px; }
+.gb-form input, .gb-form textarea { font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); }
+.gb-form textarea { resize: vertical; }
+.gb-form input:focus, .gb-form textarea:focus { outline: 2px solid var(--brand-soft); border-color: var(--brand); }
+.gb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.gb-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.gb-actions .btn { margin: 0; border: 0; cursor: pointer; font: inherit; }
+.gb-actions .btn:disabled { opacity: .6; cursor: default; }
+#gb-status { font-size: 14px; color: var(--muted); }
+.gb-list { margin-top: 28px; display: grid; gap: 12px; }
+.gb-item { background: var(--soft); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+.gb-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+.gb-head strong { color: var(--ink); font-size: 15px; }
+.gb-body { margin: 6px 0 0; color: var(--ink); white-space: pre-wrap; word-break: break-word; }
+.gb-empty { color: var(--muted); }
 @media (max-width: 640px) { .hero h1 { font-size: 34px; } .hero p.lead { font-size: 18px; } h2 { font-size: 25px; } th { width: 120px; } }
